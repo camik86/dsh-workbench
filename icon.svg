@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Workbench">
+  <defs>
+    <linearGradient id="wbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6ee7ff"/>
+      <stop offset="50%" stop-color="#8b9dff"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="wbGlow" cx="0.78" cy="0.2" r="0.68">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#wbBg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#wbGlow)"/>
+  <rect x="13" y="13" width="15" height="15" rx="4.5" fill="#ffffff" fill-opacity="0.94"/>
+  <rect x="36" y="13" width="15" height="15" rx="4.5" fill="#ffffff" fill-opacity="0.66"/>
+  <rect x="13" y="36" width="15" height="15" rx="4.5" fill="#ffffff" fill-opacity="0.66"/>
+  <circle cx="43.5" cy="43.5" r="8.2" fill="#ffffff" fill-opacity="0.26"/>
+  <circle cx="43.5" cy="43.5" r="4.6" fill="#ffffff"/>
+  <path d="M54 6.4l1.35 3.15 3.15 1.35-3.15 1.35L54 15.4l-1.35-3.15L49.5 10.9l3.15-1.35z" fill="#ffffff" fill-opacity="0.9"/>
+</svg>

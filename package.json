@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-workbench",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "工作台：唯一的整页功能容器（会话概览、番茄钟、便签、每日一言、主题皮肤、账户余额、快捷提示词）。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camik86/dsh-workbench.git"
+  },
+  "homepage": "https://github.com/camik86/dsh-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/camik86/dsh-workbench/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "workbench",
+    "dashboard",
+    "pomodoro",
+    "notes",
+    "ui"
+  ]
+}

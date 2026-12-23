@@ -1,0 +1,4 @@
+# 单个插件一个 bundle patch：只插入自己，不覆盖别人。
+- insert:
+    - id: dsh-workbench
+      name: '@local/dsh-workbench'
