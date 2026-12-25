@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Workbench",
-    "description": "The single full-page feature container: sessions, pomodoro, notes, daily line, theme skins, balance and quick prompts."
+    "description": "A full-page personal workbench with a session and workspace overview, quick actions, a pomodoro timer, notes, a daily quote and quick prompts, plus optional theme skins, account balance and system status when companion plugins are installed."
   }
 }

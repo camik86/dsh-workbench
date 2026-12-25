@@ -1,8 +1,8 @@
 {
   "name": "@local/dsh-workbench",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
-  "description": "工作台：唯一的整页功能容器（会话概览、番茄钟、便签、每日一言、主题皮肤、账户余额、快捷提示词）。",
+  "description": "整页个人工作台：会话概览与快捷操作、番茄钟、便签、每日一言、快捷提示词，并可在安装配套插件时显示主题皮肤、账户余额和系统状态。",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
