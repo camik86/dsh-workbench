@@ -1,4 +1,4 @@
-# 工作台 · dsh-workbench
+# 工作台 · dsh-astra-workbench
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的整页个人工作台：把会话与工作区概览、快捷操作、番茄钟、便签、每日一言、快捷提示词，以及可选的主题皮肤、账户余额和系统状态集中在一个面板里。
 
@@ -8,7 +8,7 @@
 
 - 从侧栏图标打开整页工作台，查看会话与工作区概览并执行快捷操作。
 - 番茄钟、便签、每日一言、快捷提示词等轻量工具。
-- 主题皮肤卡片在安装同作者的 [dsh-theme-pack](https://github.com/camik86/dsh-theme-pack) 后出现：可点击色卡切换十套皮肤、选择「默认」恢复官方配色，并单独开关氛围光效。主题包未安装或停用时，这张卡片整体隐藏，其余功能不受影响。
+- 主题皮肤卡片在安装同作者的 [dsh-astra-theme-pack](https://github.com/camik86/dsh-astra-theme-pack) 后出现：可点击色卡切换十套皮肤、选择「默认」恢复官方配色，并单独开关氛围光效。主题包未安装或停用时，这张卡片整体隐藏，其余功能不受影响。
 - 账户余额卡片在挂载时和手动刷新时请求同源接口 `/dsh-balance-lan`、`/dsh-sidebar-balance`，数据来自同作者的本机余额插件路由。未安装相关插件或路由不可用时，卡片保留并显示 `--`。
 - 系统脉搏卡片显示渲染进程的 V8 堆内存；若本机有宿主插件提供 `/api/sys-pulse`，还会在页面可见时每 3 秒刷新系统 CPU、物理内存与 DSH Host 进程数据。接口不可用时只显示渲染进程内存并给出提示。
 - 便签、提示词保存在浏览器本地存储，不需要账号；皮肤选择由主题包保存在浏览器本地存储。运行时只请求上述同源接口和本插件自己的静态资源，不访问外部网络。
@@ -16,23 +16,23 @@
 ## 安装
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-workbench
+plugin_manager install_bundle github:camik86/dsh-astra-workbench
 ```
 
 或：
 
 ```bash
-dsh plugin --profile desktop add github:camik86/dsh-workbench
+dsh plugin --profile desktop add github:camik86/dsh-astra-workbench
 ```
 
 可选搭配（皮肤切换卡需要主题包；账户余额需要余额插件）：
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-theme-pack
+plugin_manager install_bundle github:camik86/dsh-astra-theme-pack
 plugin_manager install_bundle github:camik86/dsh-minimal-balance
 ```
 
-包名保持为 `@local/dsh-workbench`，与桌面 profile 的本地链接安装以及客户端模块 id 一致；从 GitHub 安装时使用上面的仓库地址即可，并不是用包名作为公开安装地址。
+包名保持为 `dsh-astra-workbench`，与桌面 profile 的本地链接安装以及客户端模块 id 一致；从 GitHub 安装时使用上面的仓库地址即可，并不是用包名作为公开安装地址。
 
 ## 兼容性
 

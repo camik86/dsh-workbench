@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-workbench",
-  "version": "0.1.2",
+  "name": "dsh-astra-workbench",
+  "version": "0.2.0",
   "type": "module",
   "description": "整页个人工作台：会话概览与快捷操作、番茄钟、便签、每日一言、快捷提示词，并可在安装配套插件时显示主题皮肤、账户余额和系统状态。",
   "exports": {
@@ -35,11 +35,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/camik86/dsh-workbench.git"
+    "url": "https://github.com/camik86/dsh-astra-workbench.git"
   },
-  "homepage": "https://github.com/camik86/dsh-workbench#readme",
+  "homepage": "https://github.com/camik86/dsh-astra-workbench#readme",
   "bugs": {
-    "url": "https://github.com/camik86/dsh-workbench/issues"
+    "url": "https://github.com/camik86/dsh-astra-workbench/issues"
   },
   "keywords": [
     "dsh-plugin",

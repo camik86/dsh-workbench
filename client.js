@@ -1,5 +1,5 @@
 /**
- * Client 半边：@local/dsh-workbench —— 整个应用里**唯一**的功能页。
+ * Client 半边：dsh-astra-workbench —— 整个应用里**唯一**的功能页。
  *
  * 用户拍板的方针：主界面保持原版、越干净越好；皮肤/余额/快捷提示词这些功能
  * 只许出现在工作台这一页。因此本插件只做两件事：
@@ -17,7 +17,7 @@
  * 所有定时器、订阅、监听都在组件卸载 / 插件卸载时清理（见每处 cleanup）。
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-workbench',
+  id: 'dsh-astra-workbench',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
